@@ -1,0 +1,176 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #111;
+    background: #fff;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+}
+
+.site-header {
+    background: #333;
+    color: #fff;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 0;
+}
+
+.logo {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 18px;
+}
+
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    text-decoration: underline;
+}
+
+/* ===== Main Layout / Pages ===== */
+.page {
+    padding: 34px 0 60px;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: 40px;
+    align-items: start;
+    padding: 44px 0;
+}
+
+.hero-text h1 {
+    margin: 0 0 14px;
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    line-height: 1.05;
+}
+
+.hero-text p {
+    margin: 0 0 16px;
+    max-width: 62ch;
+}
+
+.quote-box {
+    margin: 18px 0 0;
+    border: 2px solid #1e4fff;
+    padding: 14px 16px;
+    max-width: 520px;
+}
+
+.quote-box blockquote {
+    margin: 0;
+}
+
+.quote-box figcaption {
+    margin-top: 10px;
+    text-align: right;
+    font-style: italic;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 18px 0;
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 14px;
+}
+
+.contact-form {
+    display: grid;
+    gap: 14px;
+    max-width: 520px;
+    margin-top: 16px;
+}
+
+.form-row {
+    display: grid;
+    gap: 6px;
+}
+
+input,
+textarea {
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    font: inherit;
+}
+
+button {
+    padding: 10px 14px;
+    border: 0;
+    border-radius: 8px;
+    background: #333;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+
+.site-footer {
+    border-top: 1px solid #eee;
+    padding: 16px 0;
+    color: #444;
+}
+
+
+@media (max-width: 800px) {
+    .header-inner {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 12px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
